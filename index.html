@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Inscritos - Evereste Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen flex flex-col items-center p-6">
+
+    <!-- Header -->
+    <header class="w-full max-w-4xl mb-8 text-center">
+        <div class="bg-blue-900 text-white p-6 rounded-xl shadow-lg">
+            <h1 class="text-2xl font-bold mb-2">Gerador de Relatório de Inscritos</h1>
+            <p class="text-blue-200">Evereste Academy - IA Aplicada à Análise de Dados</p>
+        </div>
+    </header>
+
+    <!-- Action Card -->
+    <div class="w-full max-w-4xl bg-white p-6 rounded-xl shadow-md mb-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="text-slate-700">
+            <p class="font-semibold">Pronto para exportar!</p>
+            <p class="text-sm text-slate-500">A lista abaixo já contém os destaques em amarelo solicitados.</p>
+        </div>
+        <button onclick="downloadDoc()" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold shadow transition-colors flex items-center gap-2 cursor-pointer active:scale-95 transform duration-100">
+            <i class="fas fa-file-word"></i>
+            Baixar Relatório em Word (.doc)
+        </button>
+    </div>
+
+    <!-- Preview Section -->
+    <main class="w-full max-w-4xl bg-white p-8 rounded-xl shadow-md border border-slate-200 overflow-x-auto" id="document-content">
+        
+        <!-- Word Document Content Structure -->
+        <div class="prose max-w-none text-slate-800">
+            <div style="text-align: center; margin-bottom: 20px; border-bottom: 2px solid #1e3a8a; padding-bottom: 10px;">
+                <h2 style="font-size: 24px; color: #1e3a8a; margin: 0;">Evereste Academy</h2>
+                <p style="margin: 5px 0; font-size: 14px; color: #555;">Relatório de Matrículas - Curso de IA</p>
+            </div>
+
+            <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">Curso: IA Aplicada à Análise de Dados</h3>
+            <p style="font-size: 12px; color: #666; margin-bottom: 15px;">Data de Emissão: 19/11/2025</p>
+
+            <table style="width: 100%; border-collapse: collapse; font-size: 12px; border: 1px solid #000;">
+                <thead>
+                    <tr style="background-color: #e2e8f0;">
+                        <th style="border: 1px solid #000; padding: 8px; text-align: left;">PROTOCOLO</th>
+                        <th style="border: 1px solid #000; padding: 8px; text-align: left;">ALUNO</th>
+                        <th style="border: 1px solid #000; padding: 8px; text-align: left;">E-MAIL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Regular -->
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-PUWAGJLO</td>
+                        <td style="border: 1px solid #000; padding: 8px;">Vinícius Henrique Navegantes da Cruz</td>
+                        <td style="border: 1px solid #000; padding: 8px;">vinicius.cruz@evereste.org.br</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-K5HP3GOB</td>
+                        <td style="border: 1px solid #000; padding: 8px;">Danielle Beatriz Silveira Carvalho</td>
+                        <td style="border: 1px solid #000; padding: 8px;">danielle.carvalho@evereste.org.br</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-XN6JMD82</td>
+                        <td style="border: 1px solid #000; padding: 8px;">Leonardo Barbosa de Mattos</td>
+                        <td style="border: 1px solid #000; padding: 8px;">leonrdmattos@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-QLVJE127</td>
+                        <td style="border: 1px solid #000; padding: 8px;">JOEDNA MARIA DOS SANTOS MARINHO DE LIMA</td>
+                        <td style="border: 1px solid #000; padding: 8px;">joedna.marinho@evereste.org.br</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-LYC4IC1A</td>
+                        <td style="border: 1px solid #000; padding: 8px;">CRISTIANE NASCIMENTO DA CRUZ PIMENTEL</td>
+                        <td style="border: 1px solid #000; padding: 8px;">cristiane.pimnentel@evereste.org.br</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-XRINDIAI</td>
+                        <td style="border: 1px solid #000; padding: 8px;">Fernanda Pontes</td>
+                        <td style="border: 1px solid #000; padding: 8px;">fernanda.pontes@evereste.org.br</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-BYAMYRK9</td>
+                        <td style="border: 1px solid #000; padding: 8px;">Ana Carolina Lima da Silva Soares</td>
+                        <td style="border: 1px solid #000; padding: 8px;">carolinalimadasilva@live.com</td>
+                    </tr>
+                    
+                    <!-- Highlighted -->
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-Q9P1FP77</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">Andreiza Muniz da Silva</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">andreizamuniz9@gmail.com</td>
+                    </tr>
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-IC1G4BR8</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">ILDOMAR FERNANDES DA SILVA</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">ildomar.fernandes@evereste.org.br</td>
+                    </tr>
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-YDMY3UA8</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">DAYSE DINELLY DE SOUSA</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">dayse.sousa@evereste.org.br</td>
+                    </tr>
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-FSU507QS</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">Larissa dos santos vale</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">larissavalle802@gmail.com</td>
+                    </tr>
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-SDBREJIN</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">Nanda Ithel de Souza Barroso</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">ithelnanda@gmail.com</td>
+                    </tr>
+                    
+                    <!-- Regular again -->
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-WBGLNI39</td>
+                        <td style="border: 1px solid #000; padding: 8px;">FILIPE PEREIRA SALES</td>
+                        <td style="border: 1px solid #000; padding: 8px;">filipe.sales@evereste.org.br</td>
+                    </tr>
+                    
+                     <!-- Highlighted -->
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-QUYVIYWC</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">Meiry Cely Souza De Assis</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">meiry.cely@hotmail.com</td>
+                    </tr>
+                    <tr style="background-color: #ffff00;">
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">EVR-B7DRVBGY</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">Bruno Diogo de Jesus</td>
+                        <td style="border: 1px solid #000; padding: 8px; font-weight: bold;">bruno.diogo@evereste.org.br</td>
+                    </tr>
+                    
+                    <!-- Regular -->
+                    <tr>
+                        <td style="border: 1px solid #000; padding: 8px;">EVR-M3MUJYTO</td>
+                        <td style="border: 1px solid #000; padding: 8px;">MARLLON GABREL RIBEIRO DA COSTA</td>
+                        <td style="border: 1px solid #000; padding: 8px;">marllon.costa@evereste.org.br</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script>
+        function downloadDoc() {
+            // Get the HTML content of the table container
+            var content = document.getElementById('document-content').innerHTML;
+            
+            // Create a full HTML document structure for Word to interpret
+            // We explicitly set the charset to utf-8 and add XML namespaces for Word
+            var header = "<html xmlns:o='urn:schemas-microsoft-com:office:office' " +
+                         "xmlns:w='urn:schemas-microsoft-com:office:word' " +
+                         "xmlns='http://www.w3.org/TR/REC-html40'>" +
+                         "<head><meta charset='utf-8'><title>Lista de Inscritos</title>" +
+                         // Inline styles for Word specific viewing
+                         "<style>" +
+                         "body { font-family: Arial, sans-serif; }" +
+                         "table { border-collapse: collapse; width: 100%; }" +
+                         "td, th { border: 1px solid black; padding: 5px; }" +
+                         "</style>" +
+                         "</head><body>";
+            var footer = "</body></html>";
+            
+            var sourceHTML = header + content + footer;
+            
+            // Create the blob with the correct MIME type for Word
+            var source = 'data:application/vnd.ms-word;charset=utf-8,' + encodeURIComponent(sourceHTML);
+            
+            var fileDownload = document.createElement("a");
+            document.body.appendChild(fileDownload);
+            fileDownload.href = source;
+            fileDownload.download = 'Lista_Inscritos_Evereste.doc';
+            fileDownload.click();
+            document.body.removeChild(fileDownload);
+        }
+    </script>
+</body>
+</html>
